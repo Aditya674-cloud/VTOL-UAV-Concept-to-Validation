@@ -19,7 +19,7 @@ T_total = w*Sf
 print(f"the total thrust with safety factor is{T_total} newton")
 
 T_motor = print("perlift motor")
-T_motor = T_total*n
+T_motor = T_total/n
 print(f"the per lift for each motor is {T_motor} newton")
 
 t = print("to find out thrust")
@@ -58,7 +58,6 @@ p_elec = p_real/eta
 print(f"the electric input power per motor is {p_elec} watt")
 
 t_hover = print("total hover power")
-t_hover = 4*p_elec
+t_hover = n*p_elec
 print(f"the total hover power per motor is {t_hover} watt")
-
 
